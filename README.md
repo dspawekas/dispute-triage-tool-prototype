@@ -1,12 +1,14 @@
 # Transaction Dispute Triage Tool (Prototype)
 
+**🔗 Live Demo:** [dispute-triage-tool-prototype.vercel.app](https://dispute-triage-tool-prototype.vercel.app/)
+
 A lightweight, functional internal-tool prototype simulating how a fintech Product Operations (Ops) team logs, categorizes, investigates, and identifies root causes in transaction disputes — built as a rapid prototyping demonstration using **Antigravity (Google DeepMind's agentic coding platform)**.
 
 ---
 
 ## 🎯 Context & Why This Project
 
-This prototype was built to demonstrate hands-on application of **AI-agentic workflows (Antigravity)** for rapid prototyping — directly relevant to **Paper.id's Associate Product Manager (APM)** focus areas:
+This prototype was built to demonstrate hands-on application of **AI-agentic workflows (Antigravity)** for rapid prototyping — directly relevant to Associate Product Manager roles focused on fintech operations, covering:
 - **Product Operations & Issue Resolution**: Tracing transaction failures, triaging customer escalations, and diagnosing operational bottlenecks.
 - **Process Improvement & Automation**: Identifying root-cause patterns (e.g. gateway webhook timeout drops, 3DS velocity filter false-positives) rather than merely band-aiding symptoms.
 
